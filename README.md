@@ -43,3 +43,11 @@ As it can be seen from **Figure 3**, first snapshot is rather compact, maybe it 
 
 ![**Figure 5.** 4 snapshots of BPTI folding into 5 UMAP diagrams. Points correpsonds to atoms colored according to their belonging to distinct residues](BPTI_UMAP_folding_series__wo1.png)
 **Figure 5.** 4 snapshots of BPTI folding into 5 UMAP diagrams. Points correpsonds to atoms colored according to their belonging to distinct residues.
+
+3. Natural numbers (including 0) up to 10. These numbers could be described via their belonging to the different sets according to the set-theortic definition of natural numbers (https://en.wikipedia.org/wiki/Set-theoretic_definition_of_natural_numbers), such an approach allows one to uniquely describe numbers from 0 to 10 via 11 binary features. Applying UMAP to binary descriptions is of interest. Results of the ordianry UMAP procedure are given in **Figure 6**, results of the extended UMAP procedure are given in **Figure 7**.
+
+![**Figure 6.** UMAP of the random subset of natural numbers from 0 to 10](numbers_umap_ordinary.png)
+**Figure 6.** UMAP of the random subset of natural numbers from 0 to 10.
+
+![**Figure 7.** Extended UMAP of the random subset of natural numbers from 0 to 10](numbers_umap_extended.png)
+**Figure 7.** Extended UMAP of the random subset of natural numbers from 0 to 10.
